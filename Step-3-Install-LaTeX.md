@@ -1,5 +1,3 @@
-# Step 3: Install LaTeX
-
 [![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)](https://www.tug.org/texlive/)
 
 This step may take anywhere from 30 minutes to a few hours, depending on which LaTeX installation method you landed on after [determining the distribution for you](The-Right-Distribution).

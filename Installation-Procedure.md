@@ -1,6 +1,5 @@
-# Installation Procedure
-
-This guide walks through the complete setup process for the GSU CAS LaTeX dissertation template. Each step is detailed in its own dedicated page for clarity.
+This guide walks through the complete setup process for the GSU CAS LaTeX dissertation template. 
+Each step is detailed in its own dedicated page for clarity.
 
 ## Overview of Steps
 

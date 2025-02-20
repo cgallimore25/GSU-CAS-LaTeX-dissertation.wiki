@@ -1,5 +1,3 @@
-# Step 0: Get the template
-
 If you don't have one already, I recommend creating a GitHub account.
 Not only is this a great place to open-source your own manuscript analyses and code, but in general is a great cloud storge solution for your writing/code, and it is FREE (sometimes even with Developer perks) for students.
 

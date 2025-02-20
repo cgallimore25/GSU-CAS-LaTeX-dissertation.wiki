@@ -1,4 +1,4 @@
-# Document Structure
+The below sections discuss the contents of this dissertation template repository
 
 ## Class and package files
 

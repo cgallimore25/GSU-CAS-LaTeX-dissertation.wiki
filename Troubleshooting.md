@@ -1,5 +1,3 @@
-# Troubleshooting
-
 The below sections are describe some possible issues you may encounter when using the full range of features in this template repository.
 
 ## Continuous pdf preview

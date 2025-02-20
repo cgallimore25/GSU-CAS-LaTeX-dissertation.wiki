@@ -1,5 +1,3 @@
-# Citation Style
-
 If you've worked with LaTeX before, you know that citation formatting can be one of the largest, most painful hurdles.
 Fortunately, you only have to solve it once. And here, it already is.
 

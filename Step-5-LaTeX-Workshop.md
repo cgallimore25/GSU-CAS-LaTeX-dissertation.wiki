@@ -1,5 +1,3 @@
-# Step 5: LaTeX Workshop
-
 Now that you have Strawberry Perl, your preferred LaTeX distribution, VS Code, and Git (Optional), and all are on your user `PATH`, proceed with installing the LaTeX Workshop extension in VS Code:
 
 1. Open VS Code by right-clicking in a blank space of your template subdirectory in File explorer/Finder and click "Open with Code".

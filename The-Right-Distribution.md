@@ -1,4 +1,4 @@
-# Determining the right distribution for you
+## Determining the right distribution for you
 
 There are a few options available for using LaTeX, and they ultimately depend on constraints and/or priorities that are specific to you.
 

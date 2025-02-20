@@ -1,5 +1,3 @@
-# Step 4: Required packages
-
 As mentioned in [Step 0](Step-0-Template-Download), we now turn back to the directory where you extracted this template to.
 This step runs a useful terminal command that installs remaining dependencies listed in `required_packages.txt`, which aren't supplied by our [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) subdirectory.
 

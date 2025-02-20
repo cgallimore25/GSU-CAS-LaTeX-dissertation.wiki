@@ -1,5 +1,3 @@
-# Step 2: Install Perl
-
 [![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white)](https://strawberryperl.com/)
 
 Perl is a useful scripting language that you'll never have to use here explicitly.
@@ -10,7 +8,7 @@ The above badge links to a "Strawberry Perl" installation for Windows.
 
 - Mac OS users may already have Perl installed by default — open a terminal using `Cmd+Space` > type "terminal" > run `perl -v` to check for this
 
-The decision table below indicates which Perl installer you should use depending on your admin rights status:
+For Windows users, the decision table below indicates which Strawberry Perl installer you should use depending on your admin rights status:
 
 | Admin Rights   | Yes     | No |
 | :----------:   | :------: | :-----: |

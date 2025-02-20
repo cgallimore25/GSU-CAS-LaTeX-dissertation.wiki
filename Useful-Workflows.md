@@ -1,5 +1,3 @@
-# Useful Workflows
-
 The below sections document some really useful tips and tricks for optimizing efficiency with this approach to writing.
 
 ## Create VS Code template for Chapter sections
