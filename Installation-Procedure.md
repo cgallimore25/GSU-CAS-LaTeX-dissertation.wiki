@@ -1,4 +1,4 @@
-This guide walks through the complete setup process for the GSU CAS LaTeX dissertation template. 
+This guide walks through the complete setup process for working on the GSU CAS LaTeX dissertation template in VS Code. 
 Each step is detailed in its own dedicated page for clarity.
 
 ## Overview of Steps
