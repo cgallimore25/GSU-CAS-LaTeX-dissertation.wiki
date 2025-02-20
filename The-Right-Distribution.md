@@ -40,8 +40,7 @@ You pay for that level of control with computer memory. And the LaTeX badge in t
 
 ## Option 2:
 
-If you need to be conservative with your computer's storage space (we've all hammered out a thesis on a 5-year old laptop on its last legs), then I recommend installing [TinyTex](https://yihui.org/tinytex/), compatible with Mac, Windows, and Linux.
-I include a procedure for a *very* lean distribution (~650 MB).
+If you need to be conservative with your computer's storage space (we've all hammered out a thesis on a 5-year old laptop on its last legs), then I recommend installing [TinyTex](https://yihui.org/tinytex/), a *very* lean distribution (~650 MB) compatible with Mac, Windows, and Linux.
 
 You pay for this compactness with more complexity, and will at some point or another need to become comfortable using only one command in the terminal — `tlmgr` — to install missing pieces if and when you begin to customize your dissertation by including more packages.
 
