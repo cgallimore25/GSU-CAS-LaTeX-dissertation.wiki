@@ -28,3 +28,7 @@ See a comparable set of instructions tailored to [Mac OS](https://code.visualstu
 
 If version control is of interest to you (i.e. Git), now would be the time to install it.
 I specify this **after** VS code installation because you can then specify VS Code as your default editor during Git install.
+
+---
+
+[← Step 0: Template Download](Step-0-Template-Download) | [Installation Procedure](Installation-Procedure) | [Step 2: Install Perl →](Step-2-Install-Perl)

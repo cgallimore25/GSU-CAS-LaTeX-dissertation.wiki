@@ -43,3 +43,7 @@ The below `tlmgr` commands are common across all OS, and are worth knowing for:
 | package location      |  `kpsewhich package.sty` |
 | package update        |   `tlmgr update --all`   |
 | manager update        |   `tlmgr update --self`  |
+
+---
+
+[← Step 2: Install Perl](Step-2-Install-Perl) | [Installation Procedure](Installation-Procedure) | [Step 4: Required Packages →](Step-4-Required-Packages)

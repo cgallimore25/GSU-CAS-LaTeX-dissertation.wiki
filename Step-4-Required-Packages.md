@@ -35,3 +35,7 @@ for package in $(cat required_packages.txt); do
     tlmgr install "$package"
 done
 ```
+
+---
+
+[← Step 3: Install LaTeX](Step-3-Install-LaTeX) | [Installation Procedure](Installation-Procedure) | [Step 5: LaTeX Workshop →](Step-5-LaTeX-Workshop)

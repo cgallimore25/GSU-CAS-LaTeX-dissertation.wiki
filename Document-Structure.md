@@ -25,3 +25,7 @@ While the `main` (or `master`) branch of your repository should always have the 
 
 Another great feature of a multi-file structure is that we implement the `subfiles` package, which allows us to compile individual chapter sections directly.
 This gives us the option to do more focused work on a specific section (since dissertation sections can be quite long) without worrying about compiling or looking at the entire document.
+
+---
+
+[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)

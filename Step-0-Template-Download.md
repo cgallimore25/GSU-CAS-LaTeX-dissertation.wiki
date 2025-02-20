@@ -6,3 +6,7 @@ The easiest way to get this template and start running with it is to download an
 This will create your own local version of the LaTeX code in a way that is disconnected from the main public repository.
 
 We'll come back to this directory in [Step 4](Step-4-Required-Packages).
+
+---
+
+[← Installation Procedure](Installation-Procedure) | [Step 1: Install VS Code →](Step-1-Install-VS-Code)

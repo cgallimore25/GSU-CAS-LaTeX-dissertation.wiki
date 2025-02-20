@@ -29,3 +29,7 @@ Add the following Perl directories (these will depend on your installer method)
 3. `C:/Users/myName/strawberry/c/bin`
 
 to your `PATH` by editing environment variables for your user account, as linked in [Step 1](Step-1-Install-VS-Code)
+
+---
+
+[← Step 1: Install VS Code](Step-1-Install-VS-Code) | [Installation Procedure](Installation-Procedure) | [Step 3: Install LaTeX →](Step-3-Install-LaTeX)

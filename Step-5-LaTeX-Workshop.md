@@ -6,3 +6,7 @@ Now that you have Strawberry Perl, your preferred LaTeX distribution, VS Code, a
 Once the extension is installed, open the file `main.tex` and you should be able to compile (play button in the top right corner)
 
 Happy TeX'ing!
+
+---
+
+[← Step 4: Required Packages](Step-4-Required-Packages) | [Installation Procedure](Installation-Procedure) | [Document Structure →](Document-Structure)

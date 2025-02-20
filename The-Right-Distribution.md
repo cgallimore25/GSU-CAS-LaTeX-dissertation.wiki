@@ -60,3 +60,7 @@ You forfeit autonomy when you opt for cloud-based over local.
 You may be able to version control locally using command line Git without an Overleaf subscription, but I have not pursued this avenue. 
 - You will only be able to work on this document with an internet connection.
 If Overleaf's servers are down, you cannot write.
+
+---
+
+[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)

@@ -16,3 +16,7 @@ The important thing is that you land on something that meets your requirements a
 
 I recommend creating your bibliography in [Zotero](https://www.zotero.org/), an open-source reference manager (also available in GSU's Software Center), using the [Better BibTeX](https://github.com/retorquere/zotero-better-bibtex) (BBT) for Zotero plugin.
 This extension is better optimized for text-based toolchains such as LaTeX and Markdown.
+
+---
+
+[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)
