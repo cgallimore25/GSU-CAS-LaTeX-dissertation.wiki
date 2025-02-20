@@ -1,15 +1,16 @@
-## Determining the right distribution for you
+## Determining the right LaTeX distribution for you
 
-There are a few options available for using LaTeX, and they ultimately depend on constraints and/or priorities that are specific to you.
+There are a few options available for using LaTeX, and the one to go with ultimately depends on constraints and/or priorities specific to you.
 
 Factors worth considering:
 
-- Portability
-- Available storage
+- Portability / working on-the-go
+- Available storage space
 - Version control (VC) compatibility
-- Complexity
+- Complexity (in terms of managing your environment)
 
-[Option 1](#option-1) details installation of a ***full*** TeX Live distribution — this approach requires more available storage (on the order of gigabytes), but maximizes control. 
+[Option 1](#option-1) details installation of a ***full*** TeX Live distribution — this approach requires more available storage (on the order of gigabytes), but maximizes control.
+It is the most portable, because everything is local.
 You can also install smaller TeX distributions in this way, but not as compact as the option immediately below.
 
 [Option 2](#option-2) details installation of a ***lean*** TeX Live distribution — this approach is a good middle ground, including only the base packages needed to run this template (~650 megabytes), but with the caveat that packages you decide to use when customizing your document will have to be added and managed on your own.
@@ -17,11 +18,12 @@ You can also install smaller TeX distributions in this way, but not as compact a
 [Option 3](#option-3) details ***cloud-based*** usage of LaTeX with Overleaf — this approach has the easiest and most intuitive barrier to entry, obviating the need to install any LaTeX distribution on your local machine, but with the caveat that it requires an internet connection and greatly hinders version control compatibility.
 
 The table below summarizes where these options rank on the above factors.
+Read on to understand more about them below.
 
 | Distribution | Portability |    Storage    | Version control |   Complexity  |
 |:------------:|:-----------:|:-------------:|:---------------:|:-------------:|
-| Option 1     | 🟢 Most    | 🔴 Most       | 🟢 Most        | 🟡 Moderate   |
-| Option 2     | 🟢 Most    | 🟡 Moderate   | 🟢 Most        | 🔴 Most       |
+| Option 1     | 🟢 Most    | 🔴 Most       | 🟢 Most        | 🟡 Modest     |
+| Option 2     | 🟢 Most    | 🟡 Modest     | 🟢 Most        | 🔴 Most       |
 | Option 3     | 🔴 Least   | 🟢 Least      | 🔴 Least       | 🟢 Least      |
 
 ***Major takeaway***: If local, offline, portable work and version control are important factors for you, use a local installation of a LaTeX distribution (Options 1 or 2)
@@ -56,7 +58,7 @@ Just move all files from the [Styles](/Styles/) directory to the main project di
 You forfeit autonomy when you opt for cloud-based over local.
 
 - Git integration through Overleaf directly requires a premium subscription.
-You may be able to version control locally using command line Git without an Overleaf subscription, but I have not pursued this avenue. 
+You may be able to version control locally using command line Git without an Overleaf subscription, but I have not pursued this avenue.
 - You will only be able to work on this document with an internet connection.
 If Overleaf's servers are down, you cannot write.
 
