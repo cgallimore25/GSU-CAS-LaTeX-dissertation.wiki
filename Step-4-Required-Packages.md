@@ -8,10 +8,10 @@ Though running them won't do any harm.
 - If you went with the compact TinyTex distribution, then you *will* need the below commands.
 
 Pull up your `cmd` terminal, and navigate to your extracted template directory.
-For example, on a Windows machine (may autocomplete with backslashes) and if you're inside of your user folder (`C:/Users/myName`)
+For example, on a Windows machine (may autocomplete with backslashes) and if you're inside of your user folder (`C:/Users/<myName>`)
 
 ```cmd
-cd Documents/extractedDir
+cd Documents/<your-template-dir>
 ```
 
 Then run the below terminal command from inside the extracted template project directory. This installs other standalone package requirements:
