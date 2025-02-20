@@ -20,13 +20,13 @@ For windows, if you ***have*** admin rights, you can use either the MSI installe
 
 - Installing to your *system* (MSI) will automatically add the variables to the `PATH`.
 
-If you ***don't*** have admin rights on your computer, select the Portable zip installer in the Strawberry Perl badge link above and extract it to a new folder in your user directory (e.g. `C:/Users/myName/strawberry/`).
+If you ***don't*** have admin rights on your computer, select the Portable zip installer in the Strawberry Perl badge link above and extract it to a new folder in your user directory (e.g. `C:/Users/<myName>/strawberry/`).
 
 Add the following Perl directories (these will depend on your installer method)
 
-1. `C:/Users/myName/strawberry/perl/bin`
-2. `C:/Users/myName/strawberry/perl/site/bin`, and
-3. `C:/Users/myName/strawberry/c/bin`
+1. `C:/Users/<myName>/strawberry/perl/bin`
+2. `C:/Users/<myName>/strawberry/perl/site/bin`, and
+3. `C:/Users/<myName>/strawberry/c/bin`
 
 to your `PATH` by editing environment variables for your user account, as linked in [Step 1](Step-1-Install-VS-Code)
 
