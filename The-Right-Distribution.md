@@ -18,42 +18,34 @@ You can also install smaller TeX distributions in this way, but not as compact a
 
 The table below summarizes where these options rank on the above factors.
 
-<style>
-  table td, table th {
-    text-align: center;
-    padding: 10px;
-    style="width: 100%
-  }
-</style>
-
-<table>
+<table style="width: 50%">
   <tr>
-    <th style="width: 20%">Distribution</th>
-    <th style="width: 20%">Portability</th>
-    <th style="width: 20%">Storage</th>
-    <th style="width: 20%">Version control</th>
-    <th style="width: 20%">Complexity</th>
+    <th style="width: 20%; text-align: center; padding: 10px">Distribution</th>
+    <th style="width: 20%; text-align: center; padding: 10px">Portability</th>
+    <th style="width: 20%; text-align: center; padding: 10px">Storage</th>
+    <th style="width: 20%; text-align: center; padding: 10px">Version control</th>
+    <th style="width: 20%; text-align: center; padding: 10px">Complexity</th>
   </tr>
   <tr>
-    <td>Option 1</td>
-    <td style="background-color: #98FB98; color: black">Most</td>
-    <td style="background-color: #FFB6C6; color: black">Most</td>
-    <td style="background-color: #98FB98; color: black">Most</td>
-    <td style="background-color: #FFD700 ; color: black">Moderate</td>
+    <td style="text-align: center; padding: 10px">Option 1</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
+    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Most</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
+    <td style="background-color: #FFD700; color: black; text-align: center; padding: 10px">Moderate</td>
   </tr>
   <tr>
-    <td>Option 2</td>
-    <td style="background-color: #98FB98; color: black">Most</td>
-    <td style="background-color: #FFD700 ; color: black">Moderate</td>
-    <td style="background-color: #98FB98; color: black">Most</td>
-    <td style="background-color: #FFB6C6; color: black">Most</td>
+    <td style="text-align: center; padding: 10px">Option 2</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
+    <td style="background-color: #FFD700; color: black; text-align: center; padding: 10px">Moderate</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
+    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Most</td>
   </tr>
   <tr>
-    <td>Option 3</td>
-    <td style="background-color: #FFB6C6; color: black">Least</td>
-    <td style="background-color: #98FB98; color: black">Least</td>
-    <td style="background-color: #FFB6C6; color: black">Least</td>
-    <td style="background-color: #98FB98; color: black">Least</td>
+    <td style="text-align: center; padding: 10px">Option 3</td>
+    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Least</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Least</td>
+    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Least</td>
+    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Least</td>
   </tr>
 </table>
 
