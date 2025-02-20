@@ -18,36 +18,11 @@ You can also install smaller TeX distributions in this way, but not as compact a
 
 The table below summarizes where these options rank on the above factors.
 
-<table style="width: 50%">
-  <tr>
-    <th style="width: 20%; text-align: center; padding: 10px">Distribution</th>
-    <th style="width: 20%; text-align: center; padding: 10px">Portability</th>
-    <th style="width: 20%; text-align: center; padding: 10px">Storage</th>
-    <th style="width: 20%; text-align: center; padding: 10px">Version control</th>
-    <th style="width: 20%; text-align: center; padding: 10px">Complexity</th>
-  </tr>
-  <tr>
-    <td style="text-align: center; padding: 10px">Option 1</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
-    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Most</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
-    <td style="background-color: #FFD700; color: black; text-align: center; padding: 10px">Moderate</td>
-  </tr>
-  <tr>
-    <td style="text-align: center; padding: 10px">Option 2</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
-    <td style="background-color: #FFD700; color: black; text-align: center; padding: 10px">Moderate</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Most</td>
-    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Most</td>
-  </tr>
-  <tr>
-    <td style="text-align: center; padding: 10px">Option 3</td>
-    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Least</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Least</td>
-    <td style="background-color: #FFB6C6; color: black; text-align: center; padding: 10px">Least</td>
-    <td style="background-color: #98FB98; color: black; text-align: center; padding: 10px">Least</td>
-  </tr>
-</table>
+| Distribution | Portability |    Storage    | Version control |   Complexity  |
+|:------------:|:-----------:|:-------------:|:---------------:|:-------------:|
+| Option 1     | 🟢 Most    | 🔴 Most       | 🟢 Most        | 🟡 Moderate   |
+| Option 2     | 🟢 Most    | 🟡 Moderate   | 🟢 Most        | 🔴 Most       |
+| Option 3     | 🔴 Least   | 🟢 Least      | 🔴 Least       | 🟢 Least      |
 
 ***Major takeaway***: If local, offline, portable work and version control are important factors for you, use a local installation of a LaTeX distribution (Options 1 or 2)
 
