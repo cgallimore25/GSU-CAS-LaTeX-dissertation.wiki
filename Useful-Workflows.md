@@ -27,7 +27,7 @@ Next, create a new LaTeX source file:
 \end{document}
 ```
 
-You can now name this template something like `diss-section`, which can be opened using this "File Templates" extension by right-clicking on the target subfolder you want this to reside in and selecting "New File from template"
+You can now name this template something like `diss-section`, which can be opened using this "File Templates" extension by right-clicking on the target subfolder you want this to reside in and selecting `New File from template`.
 
 ## Set-up VS Code global snippets
 
@@ -36,8 +36,8 @@ This really cool feature allows you to create your own shortcuts that essentiall
 
 Setting up a global code snippet:
 
-1. In VS Code, go to File > Preferences > User Snippets
-2. Select "New Global Snippets file..."
+1. In VS Code, go to `File > Preferences > User Snippets`
+2. Select `New Global Snippets file...`
 3. Name it something like `new-section`
 4. VS Code will create a `.code-snippets` file with some example code
 
