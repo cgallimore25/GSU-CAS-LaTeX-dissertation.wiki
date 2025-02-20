@@ -1,0 +1,16 @@
+### Navigation
+
+* [Home](Home)
+* [The Right Distribution](The-Right-Distribution)
+* [Installation Procedure](Installation-Procedure)
+    * [Step 0: Template Download](Step-0-Template-Download)
+    * [Step 1: Install VS Code](Step-1-Install-VS-Code)
+    * [Step 2: Install Perl](Step-2-Install-Perl)
+    * [Step 3: Install LaTeX](Step-3-Install-LaTeX)
+    * [Step 4: Required Packages](Step-4-Required-Packages)
+    * [Step 5: LaTeX Workshop](Step-5-LaTeX-Workshop)
+* [Document Structure](Document-Structure)
+* [Citation Style](Citation-Style)
+* [Git Guides](Git-Guides)
+* [Useful Workflows](Useful-Workflows)
+* [Troubleshooting](Troubleshooting)
