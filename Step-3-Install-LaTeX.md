@@ -19,7 +19,7 @@ For a larger distribution, see the TeX Live options linked in the LaTeX badge ab
 
 - TeX Live is the **strongly recommended** [LaTeX distribution](https://github.com/James-Yu/latex-workshop/wiki/Install) by developers of the VS Code LaTeX Workshop extension, and all of the links here provide TeX Live dists. If you *really* want to use MiKTeX, I leave that up to you.
 
-To verify your distribution is on the path, you can search `cmd` in the Windows Search bar, then run:
+To verify your distribution is on the path after installation, you can search `cmd` in the Windows Search bar, then run:
 
 ```cmd
 echo %PATH%
@@ -31,7 +31,7 @@ or in a MacOS/Linux terminal:
 echo $PATH
 ```
 
-The below `tlmgr` commands are common across all OS, and are worth knowing for:
+The below `tlmgr` commands are common across all OS, and are also worth knowing for:
 
 1. Verifying that `tlmgr` (i.e. TeX Live) is available on the `PATH`, and
 2. Later package management when using LaTeX.
