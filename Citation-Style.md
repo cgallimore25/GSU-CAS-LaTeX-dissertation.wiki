@@ -19,4 +19,4 @@ This extension is better optimized for text-based toolchains such as LaTeX and M
 
 ---
 
-[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)
+[← Document Structure](Document-Structure) | [Git Guides →](Git-Guides)

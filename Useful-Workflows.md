@@ -104,3 +104,7 @@ One useful utility command for keeping your Chapters directory clean of compilat
 ```powershell
 gci .\Chapters -r *.tex | % { pushd $_.Directory; latexmk -C $_; popd }
 ```
+
+---
+
+[← Git Guides](Git-Guides) | [Troubleshooting →](Troubleshooting)

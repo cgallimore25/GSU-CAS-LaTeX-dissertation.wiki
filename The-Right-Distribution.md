@@ -63,4 +63,4 @@ If Overleaf's servers are down, you cannot write.
 
 ---
 
-[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)
+[Return to Home](Home) | [Installation Procedure →](Installation-Procedure)

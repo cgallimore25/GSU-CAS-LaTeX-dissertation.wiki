@@ -4,25 +4,23 @@ Each step is detailed in its own dedicated page for clarity.
 ## Overview of Steps
 
 1. [Template Download](Step-0-Template-Download)
-   - Get the template files from our repository
-   - Brief explanation of repository structure
+   - Getting the template files from our repository
 
 2. [Install VS Code](Step-1-Install-VS-Code)
    - Setting up your primary editing environment
-   - Basic VS Code configuration
 
 3. [Install Perl](Step-2-Install-Perl)
-   - Required for advanced LaTeX functionality
-   - Version requirements and verification
+   - What to do *with* or *without* admin rights
 
 4. [Install LaTeX](Step-3-Install-LaTeX)
-   - Full TeX Live distribution setup
-   - Post-installation checks
+   - Verifying installation and path accessibility
 
 5. [Required Packages](Step-4-Required-Packages)
-   - Essential LaTeX packages
-   - Package verification process
+   - Bash scripting required package installations
 
 6. [LaTeX Workshop Setup](Step-5-LaTeX-Workshop)
-   - VS Code extension configuration
-   - Build settings and preferences
+   - Configure the extension that runs LaTeX
+
+---
+
+[← The Right Distribution](The-Right-Distribution) | [Step 0: Template Download →](Step-0-Template-Download)

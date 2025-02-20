@@ -28,4 +28,4 @@ This gives us the option to do more focused work on a specific section (since di
 
 ---
 
-[Return to Home](Home) | [View Source Repository](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation)
+[← Step 5: LaTeX Workshop](Step-5-LaTeX-Workshop) | [Citation Style →](Citation-Style)
