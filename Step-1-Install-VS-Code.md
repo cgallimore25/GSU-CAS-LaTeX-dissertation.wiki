@@ -26,7 +26,9 @@ See a comparable set of instructions tailored to [Mac OS](https://code.visualstu
 
 ## Recommended:
 
-If version control is of interest to you (i.e. Git), now would be the time to install it.
+[![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/downloads)
+
+If version control is of interest to you (i.e. Git), now would be the time to install it at the linked badge above.
 I specify this **after** VS code installation because you can then make VS Code your default editor during Git install, if you like having a consolidated editing environment.
 
 ---
