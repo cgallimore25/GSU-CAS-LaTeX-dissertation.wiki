@@ -2,8 +2,8 @@ The below sections document some really useful tips and tricks for optimizing ef
 
 ## Create VS Code template for Chapter sections
 
-I've found that creating new section files can be a little tedious, involving a lot of copying, pasting, and excessive clicks for compatibility with the `subfile` package (e.g. the `\documentclass{}` reference).
-Here's a great routine that allows you to create new dissertation section files with requisite `subfile` pkg lines in just a few clicks.
+I've found that creating new section files can be a little tedious, involving a lot of copying, pasting, and excessive clicks for compatibility with the `subfiles` package (e.g. the `\documentclass{}` reference).
+Here's a great routine that allows you to create new dissertation section files with requisite `subfiles` pkg lines in just a few clicks.
 
 ### Create a LaTeX source `.tex` template with "File Templates"
 
