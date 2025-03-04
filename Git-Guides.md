@@ -1,5 +1,7 @@
 This repository incorporates a [git-guides](https://github.com/cgallimore25/git-guides) submodule, a small collection of markdown cheatsheets to reference while getting comfortable with Git.
 
+***NOTE:*** You will need to install the `Markdown Footnotes` extension by Matt Bierner to properly view the footnotes in a few of the guides.
+
 Brief description of their contents:
 
 1. Guides 1-3 contain information on setting up both a remote and local repository, covering a variety of cases depending on which you started with (remote from clone, base remote without local, creating remote from local)
