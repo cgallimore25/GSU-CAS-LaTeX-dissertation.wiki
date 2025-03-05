@@ -14,7 +14,7 @@ Follow the respective steps in their linked docs for Mac or Linux.
 
 For a larger distribution, see the TeX Live options linked in the LaTeX badge above:
 
-- Distributions installed this way, however, will ***NOT*** automatically be added to the `PATH`, so their binaries (typically inside of `C:/Users/myName/texlive/2024/bin/windows`) ***must*** also be added using the Windows/Mac specific methods from [Step 1](Step-1-Install-VS-Code)
+- Distributions installed this way, however, will ***NOT*** automatically be added to the `PATH`, so their binaries (typically inside of `C:/Users/<myName>/texlive/2024/bin/windows`) ***must*** also be added using the Windows/Mac specific methods from [Step 1](Step-1-Install-VS-Code)
 
 ***NOTE:***
 

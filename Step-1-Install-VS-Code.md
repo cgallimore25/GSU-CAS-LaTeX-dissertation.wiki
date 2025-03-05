@@ -4,7 +4,7 @@ Install VS Code using the link in the badge above.
 
 Alternatively, if you are GSU student/faculty/staff, the Software Center for GSU networked machines also supplies VS Code — while it is ultimately open-source, sometimes it's best to go through the Software Center when available.
 
-All software here should be added to your `PATH` environment variables, which allows you to run programs at the command line from any directory under your User folder (e.g. `C:/Users/myName/`, for a Windows machine).
+All software here should be added to your `PATH` environment variables, which allows you to run programs at the command line from any directory under your User folder (e.g. `C:/Users/<myName>/`, for a Windows machine).
 
 Visit these links to learn how to add programs to your `PATH` environment variables [[Windows](https://www.computerhope.com/issues/ch000549.htm) | [MacOS](https://techpp.com/2021/09/08/set-path-variable-in-macos-guide/)]
 
@@ -14,7 +14,7 @@ From the official [VS Code Windows setup](https://code.visualstudio.com/docs/set
 >
 > ***Windows Tip***
 >
-> Setup adds Visual Studio Code to your `%PATH%` environment variable, to let you type `code .` in the console to open VS Code on that folder. 
+> Setup adds Visual Studio Code to your `%PATH%` environment variable, to let you type `code .` in the console to open VS Code on that folder.
 > You need to restart your console after the installation for the change to the `%PATH%` environmental variable to take effect.
 >
 >| Setup Type | Description  |
