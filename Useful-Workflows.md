@@ -9,7 +9,7 @@ Here's a great routine that allows you to create new dissertation section files 
 
 First, install the `File Templates` extension by Bruno Paz in VS Code:
 
-1. Open Extensions panel (`Ctrl+Shift+X` or `Cmd+Shift+X` on Mac)
+1. Open Extensions panel (`Ctrl+Shift+X` or <kbd>&#8984;</kbd>`+Shift+X` on Mac)
 2. Search and install for "File Templates" by Bruno Paz
 
 Next, create a new LaTeX source file:
@@ -29,16 +29,17 @@ Next, create a new LaTeX source file:
 
 You can now name this template something like `diss-section`, which can be opened using this "File Templates" extension by right-clicking on the target subfolder you want this to reside in and selecting `New File from template`.
 
-## Set-up VS Code global snippets
+## Set-up VS Code snippets
 
-An alternative way of achieving the above would be to use a global VS Code snippet.
+An alternative way of achieving the above would be to use a VS Code snippet `.code-snippets` file.
+Code snippets can be global, or scoped locally in a project-specific way by inserting the file in your `.vscode/` folder at the root of your project.
 This really cool feature allows you to create your own shortcuts that essentially auto-fill tedious lines you find yourself typing often.
 
-Setting up a global code snippet:
+Setting up a code snippet:
 
-1. In VS Code, go to `File > Preferences > User Snippets`
-2. Select `New Global Snippets file...`
-3. Name it something like `new-section`
+1. In VS Code, go to `File > Preferences > Configure Snippets`, or alternatively the shortcut `Ctrl+Shift+P` > `Snippets: Configure Snippets`
+2. Select `New Global Snippets file...`, or in the case of a project-specific snippet, `New Snippets file for <project>...`.
+3. I recommend putting all of your snippets scoped to the same language (e.g. `latex`) in the same file, which you can name something like `diss-latex` (this should already exist in your repository)
 4. VS Code will create a `.code-snippets` file with some example code
 
 Replace the content with:
@@ -77,21 +78,31 @@ You can extend this approach to alias an unlimited number of tedious operations,
 For example, the `siunitx` package is used by this LaTeX template to properly typeset SI units.
 One formulation I often use abstracts away the syntax that defines ranges used in experimental conditions (e.g. 10-20 degrees C)
 
-Opening a "New Global Snippets file...", as above, you can replace the content with:
+Opening your `diss-latex.code-snippets` file, the same as above, you can add:
 
 ```json
-{
-    "Hyphenated Single Unit Quantity Range": {
-        "prefix": "qrh",
-        "body": [
-            "\\qtyrange[range-units=single,range-phrase=-]{$1}{$2}{\\$3}$0"
-        ],
-        "description": "Create a quantity range with single units display and hyphen separator"
-    }
+"Hyphenated Single Unit Quantity Range": {
+    "scope": "latex",
+    "prefix": "qrh",
+    "body": [
+        "\\qtyrange[range-units=single,range-phrase=-]{${1}}{${2}}{${3}}$0"
+    ],
+    "description": "Create a quantity range with single units display and hyphen separator"
 }
 ```
 
-Now, I can tab complete `qrh` which produces code for defining quantity ranges, and simply input my values and units as the 3 arguments.
+after placing a comma following the curly brace which closes your `New LaTeX Section` snippet (but inside of the curly braces on the first and last line).
+
+***NOTE:***
+
+- This specific snippet should already be present in your project.
+
+Now, you can type `qrh` and tab complete, which produces code for defining quantity ranges, and simply input your 2 values and the units as the 3 arguments (tabbing through each).
+
+### Snippets that come by default
+
+The LaTeX Workshop extension provides a variety of simple [Snippets](https://github.com/James-Yu/latex-workshop/wiki/Snippets), that they detail in their Wiki.
+Here's another resource to a separate repository specifically dedicated to VS Code [LaTeX snippets](https://github.com/Einlar/latex_snippets).
 
 ## File cleaning after individual section compilations
 
