@@ -2,7 +2,7 @@ The below sections discuss the contents of this dissertation template repository
 
 ## Class and package files
 
-The `gsudiss.cls` class file defines macros and commands to structure different page types (e.g. the abstract, table of contents, figure, table, and abbreviation lists) programmtically, automating the format of your document. Both class `.cls` and pre-supplied style `.sty` files are located in the [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) subdirectory of this template.
+The `gsudiss.cls` class file defines macros and commands to structure different page types (e.g. the abstract, table of contents, figure, table, and abbreviation lists) programmtically, automating the format of your document. Both class `.cls` and pre-supplied style `.sty` files (i.e. "packages") are located in the [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) subdirectory of this template.
 
 ## Settings
 
