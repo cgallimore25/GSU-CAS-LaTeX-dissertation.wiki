@@ -52,7 +52,7 @@ This, also being a local installation, is compatible with full Git functionality
 ## Option 3:
 
 If version control and mobility are not important to you, and you're looking for a user-friendly, cloud-based LaTeX alternative that you can easily collaborate with colleagues on real-time (with internet), this set-up should be fully compatible with Overleaf.
-Just move all files from the [Styles](/Styles/) directory to the main project directory where `main.tex` is.
+Just move all files from the [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) directory to the main project directory where `main.tex` is.
 
 ***Drawbacks:***
 You forfeit autonomy when you opt for cloud-based over local.
