@@ -1,5 +1,16 @@
-This guide walks through the complete setup process for working on the GSU CAS LaTeX dissertation template in VS Code. 
-Each step is detailed in its own dedicated page for clarity.
+This guide walks through the complete setup process for working on the GSU CAS LaTeX dissertation template in VS Code.
+
+The most essential, key ingredients for working on a LaTeX project are:
+
+1. Having a LaTeX distribution
+2. Making that distribution accessible from anywhere on your computer (through `PATH` environment variables)
+3. (Specific to this repository) Having Perl installed, allowing you to compile your document at the command line from inside the root of your project, e.g.
+
+```powershell
+latexmk -pdf main.tex
+```
+
+Each step is detailed in its own dedicated page for clarity, linked below.
 
 ## Overview of Steps
 
