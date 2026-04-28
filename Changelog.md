@@ -1,6 +1,8 @@
 All notable changes to this project are documented here.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+---
+
 ## `v4.0.0` — 2026-04-27
 
 [![Latest](https://img.shields.io/badge/latest-v4.0.0-teal)](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/releases/tag/v4.0.0)
@@ -47,6 +49,8 @@ Contains all changes from `v2.0.0` and migrates abbreviation management to the `
 
 - `deluxetable` package removed to prevent collisions with the `supertabular` environment used for List of Abbreviations formatting
 
+---
+
 ## `v2.0.0` — 2025-03-06
 
 [![](https://img.shields.io/badge/v2.0.0-teal)](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/releases/tag/v2.0.0)
@@ -69,6 +73,8 @@ Contains all changes from `v2.0.0` and migrates abbreviation management to the `
 
 - References and Appendices ordering and inclusion in the Table of Contents corrected; added to `backmatter.tex`
 
+---
+
 ## `v1.0.1` — 2025-02-05
 
 [![](https://img.shields.io/badge/v1.0.1-teal)](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/releases/tag/v1.0.1)
@@ -77,6 +83,8 @@ Contains all changes from `v2.0.0` and migrates abbreviation management to the `
 
 - Open-source license file
 - Updated installation documentation
+
+---
 
 ## `v1.0.0` — 2025-02-02
 
