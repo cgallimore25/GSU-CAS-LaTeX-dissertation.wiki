@@ -35,6 +35,8 @@ An alternative way of achieving the above would be to use a VS Code snippet `.co
 Code snippets can be global, or scoped locally in a project-specific way by inserting the file in your `.vscode/` folder at the root of your project.
 This really cool feature allows you to create your own shortcuts that essentially auto-fill tedious lines you find yourself typing often.
 
+> ***NOTE:*** As of April 2026, `v4.0.0`, a `.code-snippets` file should already be deployed with this repository, though I leave the below steps in place for general reference.
+
 Setting up a code snippet:
 
 1. In VS Code, go to `File > Preferences > Configure Snippets`, or alternatively the shortcut `Ctrl+Shift+P` > `Snippets: Configure Snippets`
@@ -93,11 +95,9 @@ Opening your `diss-latex.code-snippets` file, the same as above, you can add:
 
 after placing a comma following the curly brace which closes your `New LaTeX Section` snippet (but inside of the curly braces on the first and last line).
 
-***NOTE:***
+> ***NOTE:*** This specific snippet should already be present in your project.
 
-- This specific snippet should already be present in your project.
-
-Now, you can type `qrh` and tab complete, which produces code for defining quantity ranges, and simply input your 2 values and the units as the 3 arguments (tabbing through each).
+You can now type `qrh` and tab complete, which produces code for defining quantity ranges, and simply input your 2 values and the units as the 3 arguments (tabbing through each).
 
 ### Snippets that come by default
 
@@ -118,8 +118,9 @@ gci .\Chapters -r *.tex | % { pushd $_.Directory; latexmk -C $_; popd }
 
 ***NOTE:***
 
-- The above powershell command is for windows. I don't know the equivalent in MacOS or Linux. 
+- The above powershell command is for windows.
+I don't know the equivalent in MacOS or Linux.
 
 ---
 
-[← Git Guides](Git-Guides) | [Troubleshooting →](Troubleshooting)
+[← Git Guides](Git-Guides) | [Viewing & SyncTeX →](Viewing-&-SyncTeX)
