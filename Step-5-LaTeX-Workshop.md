@@ -1,4 +1,4 @@
-Now that you have Strawberry Perl, your preferred LaTeX distribution, VS Code, and Git (Optional), and all are on your user `PATH`, the last essential step is installing the LaTeX Workshop extension in VS Code.
+Now that you have Strawberry Perl, your preferred LaTeX distribution, VS Code, and Git (Optional), and all are on your user `PATH`, the last essential step is installing the [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop/tree/master) extension in VS Code.
 
 There are several easy ways to open VS Code:
 
