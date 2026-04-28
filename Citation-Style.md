@@ -15,7 +15,9 @@ The important thing is that you land on something that meets your requirements a
 ## Generating the .bib file
 
 I recommend creating your bibliography in [Zotero](https://www.zotero.org/), an open-source reference manager (also available in GSU's Software Center), using the [Better BibTeX](https://github.com/retorquere/zotero-better-bibtex) (BBT) for Zotero plugin.
-This extension is better optimized for text-based toolchains such as LaTeX and Markdown.
+This extension is better optimized for text-based toolchains such as LaTeX and Markdown by generating more informative citation keys.
+
+> ***NOTE:*** As of April 2026, Zotero is on the beta of [version 9](https://www.zotero.org/download/), and more recent [Better BibTeX releases](https://github.com/retorquere/zotero-better-bibtex/releases) are now compatible with updated versions of Zotero.
 
 ---
 
