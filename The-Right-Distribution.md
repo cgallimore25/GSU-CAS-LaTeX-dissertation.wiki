@@ -13,18 +13,20 @@ Factors worth considering:
 It is the most portable, because everything is local.
 You can also install smaller TeX distributions in this way, but not as compact as the option immediately below.
 
-[Option 2](#option-2) details installation of a ***lean*** TeX Live distribution — this approach is a good middle ground, including only the base packages needed to run this template (~650 megabytes), but with the caveat that packages you decide to use when customizing your document will have to be added and managed on your own.
+[Option 2](#option-2) details installation of a ***lean*** TeX Live distribution — this approach is a good middle ground, including only the base packages needed to run this template (~420 megabytes), but with the caveat that packages you decide to use when customizing your document will have to be added and managed on your own.
+
+> ***NOTE:*** As of April 2026, `v4.0.0`, this repository has been most thoroughly tested with TinyTeX distributions, and ***I strongly recommend*** Options 1 or 2
 
 [Option 3](#option-3) details ***cloud-based*** usage of LaTeX with Overleaf — this approach has the easiest and most intuitive barrier to entry, obviating the need to install any LaTeX distribution on your local machine, but with the caveat that it requires an internet connection and greatly hinders version control compatibility.
 
 The table below summarizes where these options rank on the above factors.
 Read on to understand more about them below.
 
-| Distribution | Portability |    Storage    | Version control |   Complexity  |
-|:------------:|:-----------:|:-------------:|:---------------:|:-------------:|
-| Option 1     | 🟢 Most    | 🔴 Most       | 🟢 Most        | 🟡 Modest     |
-| Option 2     | 🟢 Most    | 🟡 Modest     | 🟢 Most        | 🔴 Most       |
-| Option 3     | 🔴 Least   | 🟢 Least      | 🔴 Least       | 🟢 Least      |
+| Distribution | Portability |    Storage    | Version control |   Complexity  |   Compatibility  |
+|:-------------|:------------|:--------------|:----------------|:--------------|:-----------------|
+| Option 1     | 🟢 Most    | 🔴 Most       | 🟢 Most        | 🟡 Modest     | 🟢 Most         |
+| Option 2     | 🟢 Most    | 🟡 Modest     | 🟢 Most        | 🔴 Most       | 🟢 Most         |
+| Option 3     | 🔴 Least   | 🟢 Least      | 🔴 Least       | 🟢 Least      | 🔴 Untested     |
 
 ***Major takeaway***: If local, offline, portable work and version control are important factors for you, use a local installation of a LaTeX distribution (Options 1 or 2)
 
@@ -42,17 +44,19 @@ You pay for that level of control with computer memory. And the LaTeX badge in t
 
 ## Option 2:
 
-If you need to be conservative with your computer's storage space (we've all hammered out a thesis on a 5-year old laptop on its last legs), then I recommend installing [TinyTex](https://yihui.org/tinytex/), a *very* lean distribution (~650 MB) compatible with Mac, Windows, and Linux.
+If you need to be conservative with your computer's storage space (we've all hammered out a thesis on a 5-year old laptop on its last legs), then I recommend installing [TinyTex](https://yihui.org/tinytex/), a *very* lean distribution (~420 MB) compatible with Mac, Windows, and Linux.
 
 You pay for this compactness with more complexity, and will at some point or another need to become comfortable using only one command in the terminal — `tlmgr` — to install missing pieces if and when you begin to customize your dissertation by including more packages.
 
-I provide a `required_packages.txt` file and some suggested installation routines (see [Step 4](Step-4-Required-Packages) of the Installation Procedure).
+I provide a `requirements.txt` file and some suggested installation routines (see [Step 4](Step-4-Required-Packages) of the Installation Procedure).
 This, also being a local installation, is compatible with full Git functionality.
 
 ## Option 3:
 
 If version control and mobility are not important to you, and you're looking for a user-friendly, cloud-based LaTeX alternative that you can easily collaborate with colleagues on real-time (with internet), this set-up should be fully compatible with Overleaf.
-Just move all files from the [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) directory to the main project directory where `main.tex` is.
+This would involve moving all files from the [Styles](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Styles) directory to the main project directory where `main.tex` is.
+
+>***NOTE: This is UNtested and I don't officially support this***
 
 ***Drawbacks:***
 You forfeit autonomy when you opt for cloud-based over local.
