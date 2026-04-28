@@ -13,4 +13,5 @@
 * [Citation Style](Citation-Style)
 * [Git Guides](Git-Guides)
 * [Useful Workflows](Useful-Workflows)
-* [Troubleshooting](Troubleshooting)
+* [Viewing & SyncTeX](Viewing-&-SyncTeX)
+* [Changelog](Changelog)
