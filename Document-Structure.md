@@ -18,17 +18,10 @@ The core design of this repository is as a [multi-file project](https://github.c
 
 ```text
 Root/
-├── .gitattributes
-├── .gitignore
-├── .latexmkrc
-├── apj.bst
 ├── backmatter.tex
 ├── bibliography.bib
 ├── frontmatter.tex
-├── LICENSE.md
 ├── main.tex
-├── README.md
-├── requirements.txt
 ├── usercommands.tex
 ├── Chapters/
 │   ├── appendices
