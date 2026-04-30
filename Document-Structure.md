@@ -15,6 +15,50 @@ The provided settings are rather minimalist, explicitly defining the citation ba
 ## Directories
 
 The core design of this repository is as a [multi-file project](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile#multi-file-projects), where individual Chapters have their own [directory](https://github.com/cgallimore25/GSU-CAS-LaTeX-dissertation/tree/main/Chapters), and each section has its own `.tex` file which are incorporated in the chapter file (e.g. `Chapter_XX.tex`) using `\subfile{}` commands.
+
+```text
+Root/
+├── .gitattributes
+├── .gitignore
+├── .latexmkrc
+├── apj.bst
+├── backmatter.tex
+├── bibliography.bib
+├── frontmatter.tex
+├── LICENSE.md
+├── main.tex
+├── README.md
+├── requirements.txt
+├── usercommands.tex
+├── Chapters/
+│   ├── appendices
+│   ├── ch_01
+│       ├── Chapter_01.tex        % master Chapter file
+│       ├── ch01-intro.tex        % individual sections, included in master file
+│       ├── ...
+│       └── ch01-conclusion.tex   
+│   ├── ch_02
+│   └── ch_03
+├── Frontmatter/
+│   ├── abbreviations.tex
+│   ├── abstract.tex
+│   ├── acknowledgements.tex
+│   ├── dedication.tex
+│   └── preface.tex
+├── Plots/
+│   ├── figure1-1.pdf
+│   ├── figure1-2.pdf
+│   └── etc.                      % files of any image format (png, jpeg, etc)
+├── Styles/
+│   ├── gsudiss.cls
+│   ├── <latex-package.sty>
+│   └── etc.                      % package files
+└── Tables/
+│   ├── table1-1.tex              % code for LaTeX tables
+│   ├── table2-1.tex
+    └── etc.
+```
+
 Structuring the project in this way confers a few advantages, namely:
 
 1. The ability to work on and view specific sections in isolation without compiling/viewing the entire document — enabled by the `subfiles` package.
