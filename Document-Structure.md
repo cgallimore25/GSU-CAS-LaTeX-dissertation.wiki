@@ -11,6 +11,7 @@ May be helpful to review official [documentation](https://code.visualstudio.com/
 This file is intended to be project-specific, and a ***wide*** variety of LaTeX Workshop [compilation](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile) rules and recipes can be defined here.
 
 The provided settings are rather minimalist, explicitly defining the citation backend and build recipe (`biblatex`, and `latexmk`, respectively), as well as some auto-cleaning of auxiliary files and "synctex" for snapping PDF interactions to location in code, and vice versa from code to PDF.
+These interactions are described in more detail in [Viewing & SyncTeX](Viewing-&-SyncTeX)
 
 ## Directories
 
